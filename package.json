@@ -1,5 +1,5 @@
 {
-  "name": "@flashleads/mcp-server",
+  "name": "flashleads-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for FlashLeads - Access lead generation agents from AI tools like Claude",
   "main": "build/index.js",
@@ -27,16 +27,17 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/flashleads-mcp-server.git"
+    "url": "https://github.com/MOHAMAD-ZUBI/mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/flashleads-mcp-server/issues"
+    "url": "https://github.com/MOHAMAD-ZUBI/mcp-server/issues"
   },
-  "homepage": "https://github.com/yourusername/flashleads-mcp-server#readme",
+  "homepage": "https://github.com/MOHAMAD-ZUBI/mcp-server#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
     "axios": "^1.7.9",
-    "dotenv": "^16.4.7"
+    "dotenv": "^16.4.7",
+    "flashleads-mcp": "link:../../../Library/pnpm/global/5/node_modules/flashleads-mcp"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
@@ -44,4 +45,3 @@
     "typescript": "^5.7.2"
   }
 }
-
