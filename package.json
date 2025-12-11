@@ -1,0 +1,47 @@
+{
+  "name": "@flashleads/mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for FlashLeads - Access lead generation agents from AI tools like Claude",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "flashleads-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "dev": "tsx src/index.ts",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lead-generation",
+    "web-scraping",
+    "ai-tools",
+    "claude",
+    "flashleads"
+  ],
+  "author": "FlashLeads",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/flashleads-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/flashleads-mcp-server/issues"
+  },
+  "homepage": "https://github.com/yourusername/flashleads-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
+
